@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+排版输出/
+*_排版版_*.docx
+*_格式报告_*.md
+*_格式报告_*.json
+*_验收报告_*.json
+*_WPS终检清单_*.md
